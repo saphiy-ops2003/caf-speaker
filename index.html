@@ -152,7 +152,7 @@
             right: 20px;
             z-index: 1000;
             background: rgba(255, 255, 255, 0.95);
-            padding: 10px 20px;
+            padding: 8px 16px;
             border-radius: 50px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
         }
@@ -160,7 +160,7 @@
         .lang-toggle {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 10px;
         }
 
         .lang-label {
@@ -171,8 +171,8 @@
 
         .toggle-switch {
             position: relative;
-            width: 52px;
-            height: 28px;
+            width: 48px;
+            height: 26px;
             background: #e5e7eb;
             border-radius: 50px;
             cursor: pointer;
@@ -184,8 +184,8 @@
             position: absolute;
             top: 3px;
             left: 3px;
-            width: 22px;
-            height: 22px;
+            width: 20px;
+            height: 20px;
             background: white;
             border-radius: 50%;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -197,7 +197,7 @@
         }
 
         .toggle-switch.active::before {
-            transform: translateX(24px);
+            transform: translateX(22px);
         }
 
         /* Container */
@@ -643,32 +643,188 @@
             display: none;
         }
 
-        /* Responsive */
+        /* --- RESPONSIVE DESIGN --- */
+
+        /* Tablet (max-width: 968px) */
         @media (max-width: 968px) {
+            .container {
+                padding: 80px 20px 40px;
+            }
+
             .hero-grid {
                 grid-template-columns: 1fr;
             }
 
             .product-showcase {
                 order: -1;
+                padding: 40px;
+            }
+
+            .product-info {
+                padding: 40px 20px;
+                text-align: center;
             }
 
             .product-title {
-                font-size: 2.5em;
+                font-size: 2.8em;
+            }
+
+            .highlights {
+                justify-content: center;
+            }
+
+            .highlight-item {
+                justify-content: center;
             }
 
             .specs-grid {
                 grid-template-columns: 1fr;
             }
+        }
+
+        /* Mobile (max-width: 640px) */
+        @media (max-width: 640px) {
+            .container {
+                padding: 70px 15px 30px;
+            }
+
+            /* Header/Nav */
+            .lang-toggle-wrapper {
+                top: 15px;
+                right: 15px;
+                padding: 6px 12px;
+            }
+
+            .admin-link {
+                top: 15px;
+                left: 15px;
+                padding: 8px 15px;
+                font-size: 0.9em;
+            }
+
+            /* Hero Section */
+            .hero-section {
+                border-radius: 20px;
+            }
+
+            .product-showcase {
+                padding: 30px 15px;
+            }
+
+            .product-info {
+                padding: 30px 15px;
+            }
+
+            .brand-title {
+                font-size: 1em;
+            }
+
+            .product-title {
+                font-size: 2.2em;
+                margin-bottom: 15px;
+            }
+
+            .product-subtitle {
+                font-size: 1.1em;
+                margin-bottom: 20px;
+            }
+
+            .price-section {
+                padding: 20px;
+                border-radius: 15px;
+            }
+
+            .price {
+                font-size: 2.2em;
+            }
+
+            .price-note {
+                font-size: 0.95em;
+            }
+
+            .cta-button {
+                padding: 16px 30px;
+                font-size: 1.1em;
+            }
+
+            /* Features & Specs */
+            .features-section,
+            .specs-section {
+                padding: 30px 20px;
+                border-radius: 20px;
+            }
+
+            .section-title {
+                font-size: 1.8em;
+                margin-bottom: 30px;
+            }
 
             .features-grid {
                 grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .feature-card {
+                padding: 25px;
+            }
+
+            .feature-icon {
+                font-size: 2.5em;
+            }
+
+            /* Modal */
+            .modal-content {
+                width: 95%;
+                max-height: 95vh;
+                border-radius: 20px;
+            }
+
+            .modal-header {
+                padding: 20px;
+            }
+
+            .modal-title {
+                font-size: 1.4em;
+            }
+
+            .close-modal {
+                top: 15px;
+                right: 15px;
+                font-size: 28px;
+            }
+
+            .modal-body {
+                padding: 20px;
+            }
+
+            .form-group input,
+            .form-group textarea {
+                padding: 12px;
+                font-size: 16px;
+                /* Prevent zoom on iOS */
+            }
+        }
+
+        /* Small Mobile (max-width: 380px) */
+        @media (max-width: 380px) {
+            .product-title {
+                font-size: 1.8em;
+            }
+
+            .price {
+                font-size: 1.8em;
+            }
+
+            .highlight-text {
+                font-size: 0.9em;
             }
         }
     </style>
 </head>
 
 <body>
+    <a href="admin.html" class="admin-link">🔐 Admin</a>
+
     <div class="lang-toggle-wrapper">
         <div class="lang-toggle">
             <span class="lang-label">🇱🇦 ລາວ</span>
@@ -685,7 +841,8 @@
                     <div class="product-image-container">
                         <div class="product-badge lang-lo">ຄຸນນະພາບສູງ</div>
                         <div class="product-badge lang-vi hidden">Chất Lượng Cao</div>
-                        <img src="speaker.png" alt="CAF Speaker" id="speakerImage" />
+                        <img src="speaker.png" alt="CAF Speaker" id="speakerImage"
+                            onerror="this.src='https://placehold.co/500x500/667eea/ffffff?text=CAF+Speaker'" />
                     </div>
                 </div>
 
@@ -700,8 +857,7 @@
                         ລໍາໂພງຄຸນນະພາບສູງ ສຽງຊັດເຈນ ເສດທີ່ສຸດ ເໝາະສຳລັບທຸກການໃຊ້ງານ
                     </p>
                     <p class="product-subtitle lang-vi hidden">
-                        Loa chất lượng cao, âm thanh sống động, phù hợp mọi nhu cầu sử
-                        dụng
+                        Loa chất lượng cao, âm thanh sống động, phù hợp mọi nhu cầu sử dụng
                     </p>
 
                     <div class="price-section">
@@ -768,8 +924,7 @@
                         ເທັກໂນໂລຍີສຽງທັນສະໄໝ ໃຫ້ຄຸນນະພາບສຽງທີ່ດີທີ່ສຸດ ຊັດເຈນທຸກຄວາມຖີ່
                     </p>
                     <p class="feature-description lang-vi hidden">
-                        Công nghệ âm thanh hiện đại, chất lượng âm thanh tuyệt hảo, rõ
-                        ràng mọi dải tần
+                        Công nghệ âm thanh hiện đại, chất lượng âm thanh tuyệt hảo, rõ ràng mọi dải tần
                     </p>
                 </div>
 
@@ -781,8 +936,7 @@
                         ອອກແບບໃຫ້ປະຫຍັດພະລັງງານ ໃຊ້ໄຟຟ້ານ້ອຍ ແຕ່ໃຫ້ປະສິດທິພາບສູງ
                     </p>
                     <p class="feature-description lang-vi hidden">
-                        Thiết kế tiết kiệm năng lượng, tiêu thụ điện thấp nhưng hiệu suất
-                        cao
+                        Thiết kế tiết kiệm năng lượng, tiêu thụ điện thấp nhưng hiệu suất cao
                     </p>
                 </div>
 
@@ -886,7 +1040,6 @@
                 <h2 class="modal-title lang-lo">📝 ແບບຟອມສັ່ງຊື້</h2>
                 <h2 class="modal-title lang-vi hidden">📝 Form Đặt Hàng</h2>
             </div>
-
             <div class="modal-body">
                 <form id="orderForm">
                     <div class="form-group">
@@ -894,25 +1047,21 @@
                         <label class="lang-vi hidden">👤 Họ và tên:</label>
                         <input type="text" id="fullName" required />
                     </div>
-
                     <div class="form-group">
                         <label class="lang-lo">📱 ເບີໂທລະສັບ:</label>
                         <label class="lang-vi hidden">📱 Số điện thoại:</label>
                         <input type="tel" id="phone" required placeholder="020 XXXX XXXX" />
                     </div>
-
                     <div class="form-group">
                         <label class="lang-lo">📍 ທີ່ຢູ່:</label>
                         <label class="lang-vi hidden">📍 Địa chỉ:</label>
                         <textarea id="address" rows="3" required></textarea>
                     </div>
-
                     <div class="form-group">
                         <label class="lang-lo">💬 ຂໍ້ຄວາມເພີ່ມເຕີມ:</label>
                         <label class="lang-vi hidden">💬 Ghi chú thêm:</label>
                         <textarea id="notes" rows="2"></textarea>
                     </div>
-
                     <div class="form-group">
                         <label class="lang-lo">💰 ວິທີການຊຳລະ:</label>
                         <label class="lang-vi hidden">💰 Phương thức thanh toán:</label>
@@ -934,13 +1083,12 @@
                         <span class="lang-lo">📍 ກຳລັງລະບຸຕຳແໜ່ງຂອງທ່ານ...</span>
                         <span class="lang-vi hidden">📍 Đang xác định vị trí của bạn...</span>
                     </div>
-
                     <div id="locationMap" class="location-map" style="display: none">
                         <iframe id="mapFrame" width="100%" height="250" style="border: 0"></iframe>
                     </div>
 
                     <button type="submit" class="submit-btn">
-                        <span class="lang-lo">✅ Xác Nhận Đặt Hàng</span>
+                        <span class="lang-lo">✅ ຢືນຢັນການສັ່ງຊື້</span>
                         <span class="lang-vi hidden">✅ Xác Nhận Đặt Hàng</span>
                     </button>
                 </form>
@@ -1000,122 +1148,103 @@
             const status = document.getElementById("locationStatus");
 
             if (!navigator.geolocation) {
-                status.innerHTML =
-                    currentLang === "lo"
-                        ? '<span style="color:#ef4444;">❌ ບຣາວເຊີບໍ່ຮອງຮັບ GPS</span>'
-                        : '<span style="color:#ef4444;">❌ Trình duyệt không hỗ trợ GPS</span>';
+                status.innerHTML = "❌ Browser không hỗ trợ GPS";
                 return;
             }
 
             navigator.geolocation.getCurrentPosition(
-                function (position) {
+                (position) => {
+                    const lat = position.coords.latitude;
+                    const lng = position.coords.longitude;
+                    const accuracy = position.coords.accuracy;
+
                     customerLocation = {
-                        latitude: position.coords.latitude,
-                        longitude: position.coords.longitude,
-                        accuracy: position.coords.accuracy,
+                        latitude: lat,
+                        longitude: lng,
+                        accuracy: accuracy
                     };
 
+                    status.style.display = "none";
                     const mapFrame = document.getElementById("mapFrame");
-                    mapFrame.src = `https://www.google.com/maps?q=${customerLocation.latitude},${customerLocation.longitude}&output=embed`;
+                    const mapDiv = document.getElementById("locationMap");
 
-                    document.getElementById("locationMap").style.display = "block";
-                    status.innerHTML =
-                        currentLang === "lo"
-                            ? `<span style="color:#10b981;">✅ ຕຳແໜ່ງ: ${customerLocation.latitude.toFixed(
-                                6
-                            )}, ${customerLocation.longitude.toFixed(6)}</span>`
-                            : `<span style="color:#10b981;">✅ Vị trí: ${customerLocation.latitude.toFixed(
-                                6
-                            )}, ${customerLocation.longitude.toFixed(6)}</span>`;
+                    // Use Google Maps Embed API
+                    mapFrame.src = `https://www.google.com/maps?q=${lat},${lng}&z=15&output=embed`;
+                    mapDiv.style.display = "block";
                 },
-                function (error) {
-                    status.innerHTML =
-                        currentLang === "lo"
-                            ? '<span style="color:#ef4444;">⚠️ ບໍ່ສາມາດລະບຸຕຳແໜ່ງໄດ້</span>'
-                            : '<span style="color:#ef4444;">⚠️ Không thể xác định vị trí</span>';
+                (error) => {
+                    console.error("GPS Error:", error);
+                    status.innerHTML = "⚠️ Không thể lấy vị trí. Vui lòng bật GPS.";
+                    status.style.color = "#ef4444";
+                },
+                {
+                    enableHighAccuracy: true,
+                    timeout: 10000,
+                    maximumAge: 0
                 }
             );
         }
 
-        // Form Submit
-        document
-            .getElementById("orderForm")
-            .addEventListener("submit", function (e) {
-                e.preventDefault();
+        // Handle Order Submission
+        document.getElementById("orderForm").addEventListener("submit", function (e) {
+            e.preventDefault();
 
-                const formData = {
-                    id: Date.now(),
-                    name: document.getElementById("fullName").value,
-                    phone: document.getElementById("phone").value,
-                    address: document.getElementById("address").value,
-                    notes: document.getElementById("notes").value,
-                    payment: document.querySelector('input[name="payment"]:checked')
-                        .value,
-                    location: customerLocation,
-                    timestamp: new Date().toISOString(),
-                    language: currentLang,
-                };
+            const fullName = document.getElementById("fullName").value;
+            const phone = document.getElementById("phone").value;
+            const address = document.getElementById("address").value;
+            const notes = document.getElementById("notes").value;
+            const payment = document.querySelector('input[name="payment"]:checked').value;
 
-                // Save to localStorage
-                let orders = JSON.parse(localStorage.getItem("cafOrders") || "[]");
-                orders.push(formData);
-                localStorage.setItem("cafOrders", JSON.stringify(orders));
+            const order = {
+                id: Date.now(),
+                timestamp: new Date().toISOString(),
+                name: fullName,
+                phone: phone,
+                address: address,
+                notes: notes,
+                payment: payment,
+                location: customerLocation
+            };
 
-                // Create WhatsApp message
-                let locationText = customerLocation
-                    ? `\n📍 GPS: ${customerLocation.latitude.toFixed(
-                        6
-                    )}, ${customerLocation.longitude.toFixed(
-                        6
-                    )}\n🗺️ https://www.google.com/maps?q=${customerLocation.latitude
-                    },${customerLocation.longitude}`
-                    : "\n📍 GPS: Chưa có";
+            // Save to LocalStorage (Simulating backend)
+            const orders = JSON.parse(localStorage.getItem("cafOrders") || "[]");
+            orders.push(order);
+            localStorage.setItem("cafOrders", JSON.stringify(orders));
 
-                const message =
-                    currentLang === "lo"
-                        ? `ສະບາຍດີ! ຂ້ອຍຕ້ອງການສັ່ງຊື້ລໍາໂພງ CAF\n\nຊື່: ${formData.name
-                        }\nເບີໂທ: ${formData.phone}\nທີ່ຢູ່: ${formData.address
-                        }\nວິທີການຊຳລະ: ${formData.payment === "installment"
-                            ? "ຈ່າຍເປັນງວດ 24 ເດືອນ"
-                            : "ຈ່າຍເຕັມ"
-                        }\nຂໍ້ຄວິາມ: ${formData.notes || "-"}${locationText}`
-                        : `Xin chào! Tôi muốn đặt mua Loa CAF\n\nHọ tên: ${formData.name
-                        }\nSĐT: ${formData.phone}\nĐịa chỉ: ${formData.address
-                        }\nThanh toán: ${formData.payment === "installment"
-                            ? "Trả góp 24 tháng"
-                            : "Thanh toán đủ"
-                        }\nGhi chú: ${formData.notes || "-"}${locationText}`;
+            // Send to WhatsApp
+            const phoneNumber = "8562XXXXXXXX"; // Replace with actual number
+            const mapLink = customerLocation
+                ? `https://www.google.com/maps?q=${customerLocation.latitude},${customerLocation.longitude}`
+                : "Không có vị trí";
 
-                const phoneNumber = "8562XXXXXXXX"; // Replace with actual number
-                const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
-                    message
-                )}`;
+            const message = `
+🛒 *ĐƠN HÀNG MỚI TỪ WEBSITE*
+---------------------------
+👤 Tên: ${fullName}
+📱 SĐT: ${phone}
+📍 Địa chỉ: ${address}
+💰 Thanh toán: ${payment === 'installment' ? 'Trả góp' : 'Trả thẳng'}
+💬 Ghi chú: ${notes}
+---------------------------
+📍 *Vị trí GPS:* ${mapLink}
+            `.trim();
 
-                window.open(whatsappUrl, "_blank");
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
-                alert(
-                    currentLang === "lo"
-                        ? "✅ ຂໍຂອບໃຈ! ເຮົາຈະຕິດຕໍ່ກັບທ່ານໃນໄວໆນີ້"
-                        : "✅ Cảm ơn! Chúng tôi sẽ liên hệ với bạn sớm"
-                );
+            // Show success and redirect
+            alert(currentLang === 'lo' ? "✅ ສັ່ງຊື້ສຳເລັດ! ພະນັກງານຈະຕິດຕໍ່ຫາທ່ານ." : "✅ Đặt hàng thành công! Chúng tôi sẽ liên hệ sớm.");
+            window.open(whatsappUrl, '_blank');
+            closeOrderModal();
+            document.getElementById("orderForm").reset();
+        });
 
-                closeOrderModal();
-                this.reset();
-            });
-
-        // Load saved language
-        window.addEventListener("DOMContentLoaded", () => {
+        // Initialize
+        window.addEventListener('DOMContentLoaded', () => {
             const savedLang = localStorage.getItem("preferredLanguage");
             if (savedLang && savedLang !== currentLang) {
                 toggleLanguage();
             }
         });
-
-        // Image fallback
-        document.getElementById("speakerImage").onerror = function () {
-            this.src =
-                'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect fill="%23667eea" width="400" height="400"/><text x="50%" y="50%" font-size="60" fill="white" text-anchor="middle" dy=".3em">🔊 CAF</text></svg>';
-        };
     </script>
 </body>
 
