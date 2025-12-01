@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAF Admin - Đăng Nhập</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      /* Login Page */
+      .login-container {
+        background: white;
+        padding: 50px;
+        border-radius: 25px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        max-width: 450px;
+        width: 100%;
+        animation: slideIn 0.5s ease;
+      }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .login-header {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .login-header h1 {
+        font-size: 2.5em;
+        color: #667eea;
+        margin-bottom: 10px;
+      }
+
+      .login-header p {
+        color: #6b7280;
+      }
+
+      .form-group {
+        margin-bottom: 25px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #1f2937;
+      }
+
+      .form-group input {
+        width: 100%;
+        padding: 14px 18px;
+        border: 2px solid #e5e7eb;
+        border-radius: 12px;
+        font-size: 1em;
+        transition: all 0.3s ease;
+      }
+
+      .form-group input:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      }
+
+      .login-btn {
+        width: 100%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 16px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.1em;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+      }
+
+      .login-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+      }
+
+      .error-msg {
+        color: #ef4444;
+        text-align: center;
+        margin-top: 15px;
+        font-size: 0.95em;
+        display: none;
+      }
+
+      /* Dashboard */
+      .dashboard-container {
+        display: none;
+        max-width: 1400px;
+        width: 100%;
+        padding: 20px;
+      }
+
+      .header {
+        background: white;
+        color: #667eea;
+        padding: 30px 40px;
+        border-radius: 20px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .header h1 {
+        font-size: 2em;
+        font-weight: 800;
+      }
+
+      .logout-btn {
+        background: #ef4444;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .logout-btn:hover {
+        background: #dc2626;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+      }
+
+      .stat-card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        border-left: 5px solid;
+      }
+
+      .stat-card.total {
+        border-left-color: #667eea;
+      }
+
+      .stat-card.installment {
+        border-left-color: #f59e0b;
+      }
+
+      .stat-card.full {
+        border-left-color: #10b981;
+      }
+
+      .stat-label {
+        color: #6b7280;
+        font-size: 0.9em;
+        margin-bottom: 10px;
+      }
+
+      .stat-value {
+        font-size: 2.5em;
+        font-weight: 800;
+        color: #1f2937;
+      }
+
+      .orders-section {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      .section-header {
+        padding: 25px 30px;
+        background: #f9fafb;
+        border-bottom: 2px solid #e5e7eb;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .section-header h2 {
+        font-size: 1.8em;
+        color: #1f2937;
+      }
+
+      .clear-btn,
+      .refresh-btn {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        margin-left: 10px;
+      }
+
+      .clear-btn {
+        background: #ef4444;
+        color: white;
+      }
+
+      .clear-btn:hover {
+        background: #dc2626;
+      }
+
+      .refresh-btn {
+        background: #10b981;
+        color: white;
+      }
+
+      .refresh-btn:hover {
+        background: #059669;
+      }
+
+      .orders-container {
+        padding: 30px;
+      }
+
+      .order-card {
+        background: #f9fafb;
+        border: 2px solid #e5e7eb;
+        border-radius: 15px;
+        padding: 25px;
+        margin-bottom: 20px;
+        transition: all 0.3s ease;
+      }
+
+      .order-card:hover {
+        border-color: #667eea;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .order-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #e5e7eb;
+      }
+
+      .order-id {
+        font-size: 0.9em;
+        color: #6b7280;
+      }
+
+      .order-time {
+        font-size: 0.85em;
+        color: #6b7280;
+      }
+
+      .order-details {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        margin-bottom: 15px;
+      }
+
+      .detail-item {
+        display: flex;
+        align-items: start;
+        gap: 10px;
+      }
+
+      .detail-label {
+        font-weight: 600;
+        color: #1f2937;
+        min-width: 80px;
+      }
+
+      .detail-value {
+        color: #6b7280;
+        flex: 1;
+      }
+
+      .payment-badge {
+        display: inline-block;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-size: 0.85em;
+        font-weight: 600;
+      }
+
+      .payment-badge.installment {
+        background: #fef3c7;
+        color: #92400e;
+      }
+
+      .payment-badge.full {
+        background: #d1fae5;
+        color: #065f46;
+      }
+
+      .map-section {
+        margin-top: 15px;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .map-section iframe {
+        width: 100%;
+        height: 250px;
+        border: none;
+      }
+
+      .location-link {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 16px;
+        background: #667eea;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 0.9em;
+        transition: all 0.3s ease;
+      }
+
+      .location-link:hover {
+        background: #5568d3;
+      }
+
+      .no-orders {
+        text-align: center;
+        padding: 60px;
+        color: #6b7280;
+      }
+
+      .no-orders-icon {
+        font-size: 4em;
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Login Form -->
+    <div class="login-container" id="loginContainer">
+      <div class="login-header">
+        <h1>🔐 CAF Admin</h1>
+        <p>Đăng nhập để quản lý đơn hàng</p>
+      </div>
+      <form id="loginForm">
+        <div class="form-group">
+          <label>👤 Tên đăng nhập:</label>
+          <input type="text" id="username" required autofocus />
+        </div>
+        <div class="form-group">
+          <label>🔑 Mật khẩu:</label>
+          <input type="password" id="password" required />
+        </div>
+        <button type="submit" class="login-btn">🚀 Đăng Nhập</button>
+        <div class="error-msg" id="errorMsg">
+          ❌ Sai tên đăng nhập hoặc mật khẩu!
+        </div>
+      </form>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard-container" id="dashboardContainer">
+      <div class="header">
+        <div>
+          <h1>🎵 CAF Admin Dashboard</h1>
+          <p style="color: #6b7280; margin-top: 5px">Quản Lý Đơn Hàng</p>
+        </div>
+        <button class="logout-btn" onclick="logout()">🚪 Đăng Xuất</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card total">
+          <div class="stat-label">📦 Tổng Đơn Hàng</div>
+          <div class="stat-value" id="totalOrders">0</div>
+        </div>
+        <div class="stat-card installment">
+          <div class="stat-label">💳 Trả Góp</div>
+          <div class="stat-value" id="installmentOrders">0</div>
+        </div>
+        <div class="stat-card full">
+          <div class="stat-label">💰 Thanh Toán Đủ</div>
+          <div class="stat-value" id="fullOrders">0</div>
+        </div>
+      </div>
+
+      <div class="orders-section">
+        <div class="section-header">
+          <h2>📋 Danh Sách Đơn Hàng</h2>
+          <div>
+            <button class="refresh-btn" onclick="loadOrders()">
+              🔄 Làm mới
+            </button>
+            <button class="clear-btn" onclick="clearAllOrders()">
+              🗑️ Xóa Tất Cả
+            </button>
+          </div>
+        </div>
+        <div class="orders-container" id="ordersContainer"></div>
+      </div>
+    </div>
+
+    <script>
+      // Login credentials (in production, this should be server-side)
+      const ADMIN_USERNAME = "admin";
+      const ADMIN_PASSWORD = "caf2024";
+
+      // Check if already logged in
+      window.addEventListener("DOMContentLoaded", () => {
+        const isLoggedIn = sessionStorage.getItem("cafAdminLoggedIn");
+        if (isLoggedIn === "true") {
+          showDashboard();
+        }
+      });
+
+      // Handle login
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const username = document.getElementById("username").value;
+          const password = document.getElementById("password").value;
+          const errorMsg = document.getElementById("errorMsg");
+
+          if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
+            sessionStorage.setItem("cafAdminLoggedIn", "true");
+            showDashboard();
+          } else {
+            errorMsg.style.display = "block";
+            document.getElementById("password").value = "";
+            setTimeout(() => {
+              errorMsg.style.display = "none";
+            }, 3000);
+          }
+        });
+
+      function showDashboard() {
+        document.getElementById("loginContainer").style.display = "none";
+        document.getElementById("dashboardContainer").style.display = "block";
+        document.body.style.background =
+          "linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%)";
+        loadOrders();
+      }
+
+      function logout() {
+        if (confirm("Bạn có chắc muốn đăng xuất?")) {
+          sessionStorage.removeItem("cafAdminLoggedIn");
+          location.reload();
+        }
+      }
+
+      function loadOrders() {
+        const orders = JSON.parse(localStorage.getItem("cafOrders") || "[]");
+        const container = document.getElementById("ordersContainer");
+
+        // Update stats
+        document.getElementById("totalOrders").textContent = orders.length;
+        document.getElementById("installmentOrders").textContent =
+          orders.filter((o) => o.payment === "installment").length;
+        document.getElementById("fullOrders").textContent = orders.filter(
+          (o) => o.payment === "full"
+        ).length;
+
+        if (orders.length === 0) {
+          container.innerHTML = `
+                    <div class="no-orders">
+                        <div class="no-orders-icon">📭</div>
+                        <h3>Chưa có đơn hàng nào</h3>
+                        <p>Đơn hàng sẽ hiển thị tại đây khi khách hàng đặt hàng</p>
+                    </div>
+                `;
+          return;
+        }
+
+        orders.sort((a, b) => b.id - a.id);
+
+        container.innerHTML = orders
+          .map((order) => {
+            const date = new Date(order.timestamp);
+            const formattedDate = date.toLocaleString("vi-VN");
+
+            const paymentText =
+              order.payment === "installment"
+                ? "Trả góp 24 tháng"
+                : "Thanh toán đủ";
+
+            const locationMap = order.location
+              ? `<div class="map-section">
+                           <iframe src="https://www.google.com/maps?q=${order.location.latitude},${order.location.longitude}&output=embed" loading="lazy"></iframe>
+                           <a href="https://www.google.com/maps?q=${order.location.latitude},${order.location.longitude}" 
+                              target="_blank" 
+                              class="location-link">
+                              📍 Xem trên Google Maps
+                           </a>
+                       </div>`
+              : '<p style="color: #ef4444; margin-top: 10px;">⚠️ Không có thông tin GPS</p>';
+
+            return `
+                    <div class="order-card">
+                        <div class="order-header">
+                            <div class="order-id">🆔 #${order.id}</div>
+                            <div class="order-time">🕐 ${formattedDate}</div>
+                        </div>
+                        
+                        <div class="order-details">
+                            <div class="detail-item">
+                                <div class="detail-label">👤 Tên:</div>
+                                <div class="detail-value">${order.name}</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">📱 SĐT:</div>
+                                <div class="detail-value"><a href="tel:${
+                                  order.phone
+                                }">${order.phone}</a></div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">📍 Địa chỉ:</div>
+                                <div class="detail-value">${order.address}</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">💰 Thanh toán:</div>
+                                <div class="detail-value">
+                                    <span class="payment-badge ${
+                                      order.payment
+                                    }">${paymentText}</span>
+                                </div>
+                            </div>
+                            ${
+                              order.notes
+                                ? `
+                            <div class="detail-item" style="grid-column: 1 / -1;">
+                                <div class="detail-label">💬 Ghi chú:</div>
+                                <div class="detail-value">${order.notes}</div>
+                            </div>
+                            `
+                                : ""
+                            }
+                        </div>
+
+                        ${
+                          order.location
+                            ? `
+                        <div style="background: white; padding: 15px; border-radius: 10px; margin-top: 15px;">
+                            <div style="font-weight: 600; margin-bottom: 10px; color: #667eea;">
+                                📌 Vị trí khách hàng:
+                            </div>
+                            <div style="color: #6b7280; font-size: 0.95em; margin-bottom: 5px;">
+                                📊 Tọa độ: ${order.location.latitude.toFixed(
+                                  6
+                                )}, ${order.location.longitude.toFixed(6)}
+                            </div>
+                            <div style="color: #6b7280; font-size: 0.95em;">
+                                🎯 Độ chính xác: ~${Math.round(
+                                  order.location.accuracy
+                                )}m
+                            </div>
+                            ${locationMap}
+                        </div>
+                        `
+                            : locationMap
+                        }
+                    </div>
+                `;
+          })
+          .join("");
+      }
+
+      function clearAllOrders() {
+        if (
+          confirm(
+            "⚠️ Bạn có chắc muốn xóa TẤT CẢ đơn hàng?\nHành động này không thể hoàn tác!"
+          )
+        ) {
+          localStorage.removeItem("cafOrders");
+          loadOrders();
+          alert("✅ Đã xóa tất cả đơn hàng!");
+        }
+      }
+
+      // Auto refresh every 30 seconds
+      setInterval(() => {
+        if (sessionStorage.getItem("cafAdminLoggedIn") === "true") {
+          loadOrders();
+        }
+      }, 30000);
+    </script>
+  </body>
+</html>

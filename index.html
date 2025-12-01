@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="lo">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>Loa CAF Chính Hãng | Trả Góp 0% - Bảo Hành 2 Năm | CAF Speaker Laos</title>
+    <meta name="description"
+        content="🔊 Loa CAF chất lượng cao tại Lào - Trả góp 0% lãi suất 24 tháng - Bảo hành 2 năm chính hãng - Miễn phí lắp đặt và vận chuyển - Âm thanh sống động, thiết kế hiện đại. Hotline: 020 XXXX XXXX" />
+    <meta name="keywords"
+        content="loa caf, caf speaker, loa karaoke, loa bluetooth, loa chất lượng cao, mua loa trả góp, loa giá rẻ vientiane, loa gia đình, loa công suất lớn, ລໍາໂພງ CAF, speaker laos" />
+    <meta name="author" content="CAF Speaker Laos" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="Vietnamese, Lao" />
+    <meta name="geo.region" content="LA-VT" />
+    <meta name="geo.placename" content="Vientiane" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="product" />
+    <meta property="og:url" content="https://yourwebsite.com/" />
+    <meta property="og:title" content="Loa CAF Chính Hãng - Trả Góp 0% Lãi Suất" />
+    <meta property="og:description"
+        content="Loa CAF chất lượng cao - Trả góp 0% - Bảo hành 2 năm - Miễn phí lắp đặt. Âm thanh tuyệt hảo cho mọi không gian!" />
+    <meta property="og:image" content="https://yourwebsite.com/speaker.png" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="lo_LA" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Loa CAF - Trả Góp 0% Lãi Suất" />
+    <meta name="twitter:description" content="Loa chất lượng cao, bảo hành 2 năm, miễn phí lắp đặt" />
+    <meta name="twitter:image" content="https://yourwebsite.com/speaker.png" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourwebsite.com/" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+
+    <!-- Structured Data - Product Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "Loa CAF Speaker",
+      "image": "https://yourwebsite.com/speaker.png",
+      "description": "Loa CAF chất lượng cao với âm thanh sống động, thiết kế hiện đại, bảo hành 2 năm",
+      "brand": {
+        "@type": "Brand",
+        "name": "CAF"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://yourwebsite.com/",
+        "priceCurrency": "VND",
+        "price": "11900000",
+        "priceValidUntil": "2025-12-31",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@type": "Organization",
+          "name": "CAF Speaker Laos"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "127"
+      }
+    }
+    </script>
+
+    <!-- Structured Data - Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "CAF Speaker Laos",
+      "image": "https://yourwebsite.com/speaker.png",
+      "telephone": "+856-20-XXXX-XXXX",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Your Street Address",
+        "addressLocality": "Vientiane",
+        "addressCountry": "LA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.9757,
+        "longitude": 102.6331
+      },
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #667eea;
+            --primary-dark: #5568d3;
+            --success: #10b981;
+            --danger: #ef4444;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: var(--text-dark);
+        }
+
+        /* Admin Link */
+        .admin-link {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .admin-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Language Toggle */
+        .lang-toggle-wrapper {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .lang-toggle {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lang-label {
+            font-size: 0.9em;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 52px;
+            height: 28px;
+            background: #e5e7eb;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .toggle-switch::before {
+            content: "";
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 22px;
+            height: 22px;
+            background: white;
+            border-radius: 50%;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .toggle-switch.active {
+            background: var(--primary);
+        }
+
+        .toggle-switch.active::before {
+            transform: translateX(24px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 100px 20px 50px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: white;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+            margin-bottom: 40px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            align-items: center;
+        }
+
+        .product-showcase {
+            position: relative;
+            padding: 60px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image-container {
+            position: relative;
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--success);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9em;
+            z-index: 10;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .product-image-container img {
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.2));
+            transition: all 0.4s ease;
+        }
+
+        .product-image-container:hover img {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .product-info {
+            padding: 60px;
+        }
+
+        .brand-title {
+            font-size: 1.2em;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .product-title {
+            font-size: 3.5em;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            background: linear-gradient(135deg, var(--primary) 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .product-subtitle {
+            font-size: 1.3em;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .price-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        .price {
+            font-size: 3em;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .price-note {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .highlights {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: var(--bg-light);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .highlight-item:hover {
+            transform: translateX(10px);
+            background: #f3f4f6;
+        }
+
+        .highlight-icon {
+            font-size: 1.8em;
+            flex-shrink: 0;
+        }
+
+        .highlight-text {
+            font-size: 1.05em;
+            font-weight: 600;
+        }
+
+        .cta-button {
+            width: 100%;
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            color: white;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(239, 68, 68, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(239, 68, 68, 0.4);
+        }
+
+        /* Features Section */
+        .features-section {
+            background: white;
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--text-dark);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            padding: 35px;
+            background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .feature-title {
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .feature-description {
+            color: var(--text-light);
+            line-height: 1.6;
+            font-size: 1.05em;
+        }
+
+        /* Specifications */
+        .specs-section {
+            background: white;
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            margin-bottom: 40px;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .spec-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background: var(--bg-light);
+            border-radius: 12px;
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .spec-value {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 25px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--primary) 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 40px;
+            border-radius: 25px 25px 0 0;
+            position: relative;
+        }
+
+        .modal-title {
+            font-size: 1.8em;
+            font-weight: 800;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 35px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            line-height: 1;
+        }
+
+        .close-modal:hover {
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            padding: 40px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 1.05em;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            font-size: 1em;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .radio-label {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .radio-label:hover {
+            background: var(--bg-light);
+            border-color: var(--primary);
+        }
+
+        .radio-label input {
+            margin-right: 12px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(16, 185, 129, 0.4);
+        }
+
+        .location-status {
+            margin: 20px 0;
+            padding: 15px;
+            background: var(--bg-light);
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .location-map {
+            margin-top: 20px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .lang-lo.hidden,
+        .lang-vi.hidden {
+            display: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-showcase {
+                order: -1;
+            }
+
+            .product-title {
+                font-size: 2.5em;
+            }
+
+            .specs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="lang-toggle-wrapper">
+        <div class="lang-toggle">
+            <span class="lang-label">🇱🇦 ລາວ</span>
+            <div class="toggle-switch" id="langToggle" onclick="toggleLanguage()"></div>
+            <span class="lang-label">🇻🇳 Việt</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="hero-grid">
+                <div class="product-showcase">
+                    <div class="product-image-container">
+                        <div class="product-badge lang-lo">ຄຸນນະພາບສູງ</div>
+                        <div class="product-badge lang-vi hidden">Chất Lượng Cao</div>
+                        <img src="speaker.png" alt="CAF Speaker" id="speakerImage" />
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <div class="brand-title lang-lo">🎵 ຮ້ານ CAF</div>
+                    <div class="brand-title lang-vi hidden">🎵 CỬA HÀNG CAF</div>
+
+                    <h1 class="product-title lang-lo">ລໍາໂພງ CAF</h1>
+                    <h1 class="product-title lang-vi hidden">Loa CAF</h1>
+
+                    <p class="product-subtitle lang-lo">
+                        ລໍາໂພງຄຸນນະພາບສູງ ສຽງຊັດເຈນ ເສດທີ່ສຸດ ເໝາະສຳລັບທຸກການໃຊ້ງານ
+                    </p>
+                    <p class="product-subtitle lang-vi hidden">
+                        Loa chất lượng cao, âm thanh sống động, phù hợp mọi nhu cầu sử
+                        dụng
+                    </p>
+
+                    <div class="price-section">
+                        <div class="price">
+                            11.900.000 <span class="lang-lo">ກີບ</span><span class="lang-vi hidden">VNĐ</span>
+                        </div>
+                        <div class="price-note lang-lo">
+                            ✨ ລາຄາພ້ອມຕິດຕັ້ງ | ຮັບປະກັນ 2 ປີ
+                        </div>
+                        <div class="price-note lang-vi hidden">
+                            ✨ Giá trọn gói lắp đặt | Bảo hành 2 năm
+                        </div>
+                    </div>
+
+                    <div class="highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">💳</div>
+                            <div class="highlight-text lang-lo">
+                                ຈ່າຍເປັນງວດ 24 ເດືອນ - 0% ດອກເບ້ຍ
+                            </div>
+                            <div class="highlight-text lang-vi hidden">
+                                Trả góp 24 tháng - 0% lãi suất
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🛡️</div>
+                            <div class="highlight-text lang-lo">
+                                ຮັບປະກັນ 02 ປີ ເຕັມຈາກບໍລິສັດ
+                            </div>
+                            <div class="highlight-text lang-vi hidden">
+                                Bảo hành 02 năm chính hãng
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🚚</div>
+                            <div class="highlight-text lang-lo">
+                                ຟຣີການຕິດຕັ້ງ ແລະ ຂົນສົ່ງ
+                            </div>
+                            <div class="highlight-text lang-vi hidden">
+                                Miễn phí lắp đặt và vận chuyển
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="cta-button" onclick="openOrderModal()">
+                        <span class="lang-lo">🛒 ສັ່ງຊື້ດຽວນີ້</span>
+                        <span class="lang-vi hidden">🛒 Đặt Hàng Ngay</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="features-section">
+            <h2 class="section-title lang-lo">✨ ຄຸນສົມບັດເດັ່ນ</h2>
+            <h2 class="section-title lang-vi hidden">✨ Tính Năng Nổi Bật</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔊</div>
+                    <h3 class="feature-title lang-lo">ສຽງທີ່ທรງພະລັງ</h3>
+                    <h3 class="feature-title lang-vi hidden">Âm Thanh Mạnh Mẽ</h3>
+                    <p class="feature-description lang-lo">
+                        ເທັກໂນໂລຍີສຽງທັນສະໄໝ ໃຫ້ຄຸນນະພາບສຽງທີ່ດີທີ່ສຸດ ຊັດເຈນທຸກຄວາມຖີ່
+                    </p>
+                    <p class="feature-description lang-vi hidden">
+                        Công nghệ âm thanh hiện đại, chất lượng âm thanh tuyệt hảo, rõ
+                        ràng mọi dải tần
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title lang-lo">ປະຫຍັດພະລັງງານ</h3>
+                    <h3 class="feature-title lang-vi hidden">Tiết Kiệm Điện</h3>
+                    <p class="feature-description lang-lo">
+                        ອອກແບບໃຫ້ປະຫຍັດພະລັງງານ ໃຊ້ໄຟຟ້ານ້ອຍ ແຕ່ໃຫ້ປະສິດທິພາບສູງ
+                    </p>
+                    <p class="feature-description lang-vi hidden">
+                        Thiết kế tiết kiệm năng lượng, tiêu thụ điện thấp nhưng hiệu suất
+                        cao
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="feature-title lang-lo">ດີໄຊນ໌ທັນສະໄໝ</h3>
+                    <h3 class="feature-title lang-vi hidden">Thiết Kế Hiện Đại</h3>
+                    <p class="feature-description lang-lo">
+                        ຮູບຊົງສວຍງາມ ທັນສະໄໝ ເໝາະກັບທຸກສະຖານທີ່
+                    </p>
+                    <p class="feature-description lang-vi hidden">
+                        Kiểu dáng đẹp mắt, hiện đại, phù hợp mọi không gian
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔌</div>
+                    <h3 class="feature-title lang-lo">ເຊື່ອມຕໍ່ງ່າຍ</h3>
+                    <h3 class="feature-title lang-vi hidden">Kết Nối Dễ Dàng</h3>
+                    <p class="feature-description lang-lo">
+                        ຮອງຮັບການເຊື່ອມຕໍ່ຫຼາຍຮູບແບບ Bluetooth, USB, AUX
+                    </p>
+                    <p class="feature-description lang-vi hidden">
+                        Hỗ trợ nhiều kết nối: Bluetooth, USB, AUX
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💪</div>
+                    <h3 class="feature-title lang-lo">ທົນທານ ແໜ້ນແຟ້ນ</h3>
+                    <h3 class="feature-title lang-vi hidden">Bền Bỉ Vượt Trội</h3>
+                    <p class="feature-description lang-lo">
+                        ວັດສະດຸຄຸນນະພາບສູງ ທົນທານຕໍ່ການໃຊ້ງານໄດ້ຍາວນານ
+                    </p>
+                    <p class="feature-description lang-vi hidden">
+                        Vật liệu cao cấp, độ bền cao, sử dụng lâu dài
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3 class="feature-title lang-lo">ຄຸ້ມຄ່າທີ່ສຸດ</h3>
+                    <h3 class="feature-title lang-vi hidden">Giá Trị Tốt Nhất</h3>
+                    <p class="feature-description lang-lo">
+                        ລາຄາເໝາະສົມ ຄຸນນະພາບເກີນຄາດ ຄຸ້ມຄ່າສຳລັບທຸກການລົງທຶນ
+                    </p>
+                    <p class="feature-description lang-vi hidden">
+                        Giá cả hợp lý, chất lượng vượt mong đợi, xứng đáng đầu tư
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Specifications -->
+        <div class="specs-section">
+            <h2 class="section-title lang-lo">📋 ຂໍ້ມູນຈໍາເພາະ</h2>
+            <h2 class="section-title lang-vi hidden">📋 Thông Số Kỹ Thuật</h2>
+
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <span class="spec-label lang-lo">💰 ລາຄາ:</span>
+                    <span class="spec-label lang-vi hidden">💰 Giá:</span>
+                    <span class="spec-value">11.900.000 ກີບ/VNĐ</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label lang-lo">🛡️ ຮັບປະກັນ:</span>
+                    <span class="spec-label lang-vi hidden">🛡️ Bảo hành:</span>
+                    <span class="spec-value lang-lo">02 ປີ ເຕັມ</span>
+                    <span class="spec-value lang-vi hidden">02 năm chính hãng</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label lang-lo">💳 ຈ່າຍກ່ອນ:</span>
+                    <span class="spec-label lang-vi hidden">💳 Trả trước:</span>
+                    <span class="spec-value">30% (3.570.000)</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label lang-lo">💰 ຈ່າຍເດືອນລະ:</span>
+                    <span class="spec-label lang-vi hidden">💰 Trả mỗi tháng:</span>
+                    <span class="spec-value">345.416 (24 ງວດ/kỳ)</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label lang-lo">📞 Hotline:</span>
+                    <span class="spec-label lang-vi hidden">📞 Hotline:</span>
+                    <span class="spec-value">020 XXXX XXXX</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label lang-lo">📍 ສາຂາ:</span>
+                    <span class="spec-label lang-vi hidden">📍 Chi nhánh:</span>
+                    <span class="spec-value lang-lo">ວຽງຈັນ, ລາວ</span>
+                    <span class="spec-value lang-vi hidden">Vientiane, Lào</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close-modal" onclick="closeOrderModal()">&times;</span>
+                <h2 class="modal-title lang-lo">📝 ແບບຟອມສັ່ງຊື້</h2>
+                <h2 class="modal-title lang-vi hidden">📝 Form Đặt Hàng</h2>
+            </div>
+
+            <div class="modal-body">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label class="lang-lo">👤 ຊື່ ແລະ ນາມສະກຸນ:</label>
+                        <label class="lang-vi hidden">👤 Họ và tên:</label>
+                        <input type="text" id="fullName" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="lang-lo">📱 ເບີໂທລະສັບ:</label>
+                        <label class="lang-vi hidden">📱 Số điện thoại:</label>
+                        <input type="tel" id="phone" required placeholder="020 XXXX XXXX" />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="lang-lo">📍 ທີ່ຢູ່:</label>
+                        <label class="lang-vi hidden">📍 Địa chỉ:</label>
+                        <textarea id="address" rows="3" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="lang-lo">💬 ຂໍ້ຄວາມເພີ່ມເຕີມ:</label>
+                        <label class="lang-vi hidden">💬 Ghi chú thêm:</label>
+                        <textarea id="notes" rows="2"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="lang-lo">💰 ວິທີການຊຳລະ:</label>
+                        <label class="lang-vi hidden">💰 Phương thức thanh toán:</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="payment" value="installment" checked />
+                                <span class="lang-lo">ຈ່າຍເປັນງວດ 24 ເດືອນ (0% ດອກເບ້ຍ)</span>
+                                <span class="lang-vi hidden">Trả góp 24 tháng (0% lãi)</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="payment" value="full" />
+                                <span class="lang-lo">ຈ່າຍເຕັມ</span>
+                                <span class="lang-vi hidden">Thanh toán đủ</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="location-status" id="locationStatus">
+                        <span class="lang-lo">📍 ກຳລັງລະບຸຕຳແໜ່ງຂອງທ່ານ...</span>
+                        <span class="lang-vi hidden">📍 Đang xác định vị trí của bạn...</span>
+                    </div>
+
+                    <div id="locationMap" class="location-map" style="display: none">
+                        <iframe id="mapFrame" width="100%" height="250" style="border: 0"></iframe>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span class="lang-lo">✅ Xác Nhận Đặt Hàng</span>
+                        <span class="lang-vi hidden">✅ Xác Nhận Đặt Hàng</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentLang = "lo";
+        let customerLocation = null;
+
+        // Language Toggle
+        function toggleLanguage() {
+            const toggle = document.getElementById("langToggle");
+            const loElements = document.querySelectorAll(".lang-lo");
+            const viElements = document.querySelectorAll(".lang-vi");
+
+            toggle.classList.toggle("active");
+
+            if (currentLang === "lo") {
+                currentLang = "vi";
+                loElements.forEach((el) => el.classList.add("hidden"));
+                viElements.forEach((el) => el.classList.remove("hidden"));
+            } else {
+                currentLang = "lo";
+                loElements.forEach((el) => el.classList.remove("hidden"));
+                viElements.forEach((el) => el.classList.add("hidden"));
+            }
+
+            localStorage.setItem("preferredLanguage", currentLang);
+        }
+
+        // Modal Functions
+        function openOrderModal() {
+            document.getElementById("orderModal").style.display = "flex";
+            document.body.style.overflow = "hidden";
+            // Auto get location
+            setTimeout(getCustomerLocation, 500);
+        }
+
+        function closeOrderModal() {
+            document.getElementById("orderModal").style.display = "none";
+            document.body.style.overflow = "auto";
+            customerLocation = null;
+            document.getElementById("locationMap").style.display = "none";
+            document.getElementById("locationStatus").style.display = "block";
+        }
+
+        window.onclick = function (event) {
+            if (event.target === document.getElementById("orderModal")) {
+                closeOrderModal();
+            }
+        };
+
+        // Get GPS Location
+        function getCustomerLocation() {
+            const status = document.getElementById("locationStatus");
+
+            if (!navigator.geolocation) {
+                status.innerHTML =
+                    currentLang === "lo"
+                        ? '<span style="color:#ef4444;">❌ ບຣາວເຊີບໍ່ຮອງຮັບ GPS</span>'
+                        : '<span style="color:#ef4444;">❌ Trình duyệt không hỗ trợ GPS</span>';
+                return;
+            }
+
+            navigator.geolocation.getCurrentPosition(
+                function (position) {
+                    customerLocation = {
+                        latitude: position.coords.latitude,
+                        longitude: position.coords.longitude,
+                        accuracy: position.coords.accuracy,
+                    };
+
+                    const mapFrame = document.getElementById("mapFrame");
+                    mapFrame.src = `https://www.google.com/maps?q=${customerLocation.latitude},${customerLocation.longitude}&output=embed`;
+
+                    document.getElementById("locationMap").style.display = "block";
+                    status.innerHTML =
+                        currentLang === "lo"
+                            ? `<span style="color:#10b981;">✅ ຕຳແໜ່ງ: ${customerLocation.latitude.toFixed(
+                                6
+                            )}, ${customerLocation.longitude.toFixed(6)}</span>`
+                            : `<span style="color:#10b981;">✅ Vị trí: ${customerLocation.latitude.toFixed(
+                                6
+                            )}, ${customerLocation.longitude.toFixed(6)}</span>`;
+                },
+                function (error) {
+                    status.innerHTML =
+                        currentLang === "lo"
+                            ? '<span style="color:#ef4444;">⚠️ ບໍ່ສາມາດລະບຸຕຳແໜ່ງໄດ້</span>'
+                            : '<span style="color:#ef4444;">⚠️ Không thể xác định vị trí</span>';
+                }
+            );
+        }
+
+        // Form Submit
+        document
+            .getElementById("orderForm")
+            .addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const formData = {
+                    id: Date.now(),
+                    name: document.getElementById("fullName").value,
+                    phone: document.getElementById("phone").value,
+                    address: document.getElementById("address").value,
+                    notes: document.getElementById("notes").value,
+                    payment: document.querySelector('input[name="payment"]:checked')
+                        .value,
+                    location: customerLocation,
+                    timestamp: new Date().toISOString(),
+                    language: currentLang,
+                };
+
+                // Save to localStorage
+                let orders = JSON.parse(localStorage.getItem("cafOrders") || "[]");
+                orders.push(formData);
+                localStorage.setItem("cafOrders", JSON.stringify(orders));
+
+                // Create WhatsApp message
+                let locationText = customerLocation
+                    ? `\n📍 GPS: ${customerLocation.latitude.toFixed(
+                        6
+                    )}, ${customerLocation.longitude.toFixed(
+                        6
+                    )}\n🗺️ https://www.google.com/maps?q=${customerLocation.latitude
+                    },${customerLocation.longitude}`
+                    : "\n📍 GPS: Chưa có";
+
+                const message =
+                    currentLang === "lo"
+                        ? `ສະບາຍດີ! ຂ້ອຍຕ້ອງການສັ່ງຊື້ລໍາໂພງ CAF\n\nຊື່: ${formData.name
+                        }\nເບີໂທ: ${formData.phone}\nທີ່ຢູ່: ${formData.address
+                        }\nວິທີການຊຳລະ: ${formData.payment === "installment"
+                            ? "ຈ່າຍເປັນງວດ 24 ເດືອນ"
+                            : "ຈ່າຍເຕັມ"
+                        }\nຂໍ້ຄວິາມ: ${formData.notes || "-"}${locationText}`
+                        : `Xin chào! Tôi muốn đặt mua Loa CAF\n\nHọ tên: ${formData.name
+                        }\nSĐT: ${formData.phone}\nĐịa chỉ: ${formData.address
+                        }\nThanh toán: ${formData.payment === "installment"
+                            ? "Trả góp 24 tháng"
+                            : "Thanh toán đủ"
+                        }\nGhi chú: ${formData.notes || "-"}${locationText}`;
+
+                const phoneNumber = "8562XXXXXXXX"; // Replace with actual number
+                const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+                    message
+                )}`;
+
+                window.open(whatsappUrl, "_blank");
+
+                alert(
+                    currentLang === "lo"
+                        ? "✅ ຂໍຂອບໃຈ! ເຮົາຈະຕິດຕໍ່ກັບທ່ານໃນໄວໆນີ້"
+                        : "✅ Cảm ơn! Chúng tôi sẽ liên hệ với bạn sớm"
+                );
+
+                closeOrderModal();
+                this.reset();
+            });
+
+        // Load saved language
+        window.addEventListener("DOMContentLoaded", () => {
+            const savedLang = localStorage.getItem("preferredLanguage");
+            if (savedLang && savedLang !== currentLang) {
+                toggleLanguage();
+            }
+        });
+
+        // Image fallback
+        document.getElementById("speakerImage").onerror = function () {
+            this.src =
+                'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect fill="%23667eea" width="400" height="400"/><text x="50%" y="50%" font-size="60" fill="white" text-anchor="middle" dy=".3em">🔊 CAF</text></svg>';
+        };
+    </script>
+</body>
+
+</html>
